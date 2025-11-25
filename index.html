@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>B?ng Ðang Ký Môn Thi THPT</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        table {
+            width: 60%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        h2 {
+            color: #333;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Phi?u Ðang Ký Môn Thi THPT Qu?c Gia</h2>
+
+<form>
+    <label>H? và tên: </label>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>S? báo danh: </label>
+    <input type="text" name="sbd" required><br><br>
+
+    <table>
+        <tr>
+            <th>Ch?n</th>
+            <th>Môn thi</th>
+            <th>B?t bu?c / T? ch?n</th>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="Toán"></td>
+            <td>Toán</td>
+            <td>B?t bu?c</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="Ng? van"></td>
+            <td>Ng? van</td>
+            <td>B?t bu?c</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="Ngo?i ng?"></td>
+            <td>Ngo?i ng?</td>
+            <td>B?t bu?c</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="V?t lý"></td>
+            <td>V?t lý</td>
+            <td>T? ch?n</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="Hóa h?c"></td>
+            <td>Hóa h?c</td>
+            <td>T? ch?n</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="Sinh h?c"></td>
+            <td>Sinh h?c</td>
+            <td>T? ch?n</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="L?ch s?"></td>
+            <td>L?ch s?</td>
+            <td>T? ch?n</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="Ð?a lý"></td>
+            <td>Ð?a lý</td>
+            <td>T? ch?n</td>
+        </tr>
+        <tr>
+            <td><input type="checkbox" name="subject" value="GDCD"></td>
+            <td>Giáo d?c công dân</td>
+            <td>T? ch?n</td>
+        </tr>
+    </table>
+
+    <button type="submit">G?i dang ký</button>
+</form>
+
+</body>
+</html>
